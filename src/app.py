@@ -91,6 +91,6 @@ def report():
 	return render_template('report.html', prediction_text=prediction_text, user_input=user_input)
 
 
-if __name__ == '__main__':
-	setup_logging(prefix="app")
-	app.run(host='0.0.0.0', port=5000, debug=True)
+if __name__ == "__main__":
+    app.run(debug=True)
+
